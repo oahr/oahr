@@ -63,6 +63,7 @@ Connect non-Amiga hardware to your trusty Amiga.
 | [Open PSX2AmigaPad Adapter](https://github.com/SukkoPera/OpenPSX2AmigaPadAdapter) | SukkoPera | PSX joystick adapter |
 | [RGB2HDMI CPLD Board](https://github.com/LinuxJedi/AmigaRGBtoHDMI) | LinuxJedi | HDMI adapter |
 | [Stalker](https://github.com/gianlucarenzi/stalker) | Gianluca Renzi | USB keyboard adapter |
+| [Stumpi's WiFi-Box](https://gitlab.com/marceljaehne/stumpis-wifibox) | Stumpi | WiFi and Bluetooth via parallel port |
 | [UWMouse](http://bax.comlab.uni-rostock.de/en/hardware/amiga-usb-mouse/) | Henryk Richter | USB mouse adapter |
 | [YAMI](https://codeberg.org/shred/yami) | Shred | Serial mouse adapter |
 
